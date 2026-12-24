@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+jars/*.jar
+sentiment_cache.json
+sentiment_cache.json.tmp
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/csv/*.csv
+.DS_Store

@@ -1,0 +1,11 @@
+kafka-python-ng>=2.2.3
+yfinance>=0.2.50
+feedparser>=6.0.11
+beautifulsoup4>=4.11.1
+requests>=2.26.0
+transformers>=4.44.0
+torch>=2.2.0
+streamlit>=1.52.0
+plotly>=5.24.0
+pandas>=2.2.0
+apache-flink==2.3.1

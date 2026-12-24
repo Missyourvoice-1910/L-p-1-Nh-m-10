@@ -1,0 +1,48 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "0. Historical Crawler (01/2023 - 12/2026)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/historical_crawler.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "1. Producer (Yahoo Finance -> Redpanda + DB)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/producer.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "2. Flink Job (1s / 10s / 1m Windows)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/flink_job.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "3. Verified News Sentiment (PhoBERT VN)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/news_sentiment.py",
+      "args": [
+        "--mode",
+        "phobert"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "4. Streamlit Dashboard (VNQuant Terminal)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "args": [
+        "run",
+        "app.py"
+      ],
+      "console": "integratedTerminal"
+    }
+  ]
+}
