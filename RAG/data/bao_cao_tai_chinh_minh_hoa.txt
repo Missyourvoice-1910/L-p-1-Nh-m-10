@@ -1,0 +1,23 @@
+BÁO CÁO TÀI CHÍNH MINH HỌA – CÔNG TY ABC
+Lưu ý: Toàn bộ số liệu dưới đây là giả lập, chỉ dùng để kiểm thử chương trình.
+
+BÁO CÁO KẾT QUẢ KINH DOANH (Đơn vị: triệu đồng)
+Chỉ tiêu | Năm 2024 | Năm 2023
+Doanh thu thuần | 500000 | 420000
+Giá vốn hàng bán | 300000 | 250000
+Lợi nhuận gộp | 200000 | 170000
+Chi phí bán hàng | 45000 | 40000
+Chi phí quản lý doanh nghiệp | 30000 | 28000
+Lợi nhuận sau thuế | 80000 | 65000
+
+BẢNG CÂN ĐỐI KẾ TOÁN (Đơn vị: triệu đồng)
+Chỉ tiêu | Năm 2024 | Năm 2023
+Tổng tài sản | 900000 | 820000
+Nợ phải trả | 500000 | 470000
+Vốn chủ sở hữu | 400000 | 350000
+
+BÁO CÁO LƯU CHUYỂN TIỀN TỆ (Đơn vị: triệu đồng)
+Chỉ tiêu | Năm 2024 | Năm 2023
+Lưu chuyển tiền thuần từ hoạt động kinh doanh | 95000 | 72000
+Lưu chuyển tiền thuần từ hoạt động đầu tư | -40000 | -35000
+Lưu chuyển tiền thuần từ hoạt động tài chính | -20000 | -15000
